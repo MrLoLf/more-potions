@@ -104,7 +104,7 @@ public final class MorePotions {
 	}
 
 	private static RegistryEntry<Potion> register(String id, Potion potion) {
-		return Registry.registerReference(Registries.POTION, new Identifier(Init.MODID, id), potion);
+		return Registry.registerReference(Registries.POTION, Identifier.of(Init.MODID, id), potion);
 	}
 
 	private static RegistryEntry<Potion> register(String id, Potion potion, Item ingredient, RegistryEntry<Potion> from) {
@@ -115,10 +115,10 @@ public final class MorePotions {
 	private static void mapPotions(RegistryEntry<Potion> in, Item ingredient, RegistryEntry<Potion> result, BrewingRecipeRegistry.Builder builder) {
 		Identifier inId = idOf(in);
 		Identifier outId = idOf(result);
-		var inLong = Registries.POTION.getEntry(new Identifier(inId.getNamespace(), "long_" + inId.getPath()));
-		var inStrong = Registries.POTION.getEntry(new Identifier(inId.getNamespace(), "strong_" + inId.getPath()));
-		var outLong = Registries.POTION.getEntry(new Identifier(outId.getNamespace(), "long_" + outId.getPath()));
-		var outStrong = Registries.POTION.getEntry(new Identifier(outId.getNamespace(), "strong_" + outId.getPath()));
+		var inLong = Registries.POTION.getEntry(Identifier.of(inId.getNamespace(), "long_" + inId.getPath()));
+		var inStrong = Registries.POTION.getEntry(Identifier.of(inId.getNamespace(), "strong_" + inId.getPath()));
+		var outLong = Registries.POTION.getEntry(Identifier.of(outId.getNamespace(), "long_" + outId.getPath()));
+		var outStrong = Registries.POTION.getEntry(Identifier.of(outId.getNamespace(), "strong_" + outId.getPath()));
 		if (outLong.isPresent() && inLong.isPresent()) {
 			builder.registerPotionRecipe(inLong.get(), ingredient, outLong.get());
 		}
@@ -130,8 +130,8 @@ public final class MorePotions {
 
 	private static void variantRecipes(RegistryEntry<Potion> potion, BrewingRecipeRegistry.Builder builder) {
 		Identifier id = idOf(potion);
-		var lengthy = Registries.POTION.getEntry(new Identifier(id.getNamespace(), "long_" + id.getPath()));
-		var strong = Registries.POTION.getEntry(new Identifier(id.getNamespace(), "strong_" + id.getPath()));
+		var lengthy = Registries.POTION.getEntry(Identifier.of(id.getNamespace(), "long_" + id.getPath()));
+		var strong = Registries.POTION.getEntry(Identifier.of(id.getNamespace(), "strong_" + id.getPath()));
 		if (lengthy.isPresent()) {
 			builder.registerPotionRecipe(potion, Items.REDSTONE, lengthy.get());
 		}
@@ -155,7 +155,7 @@ public final class MorePotions {
 
 		public void init(BrewingRecipeRegistry.Builder builder) {
 			// Resolve the result entry by id (registration happens in static init).
-			var result = Registries.POTION.getEntry(new Identifier(Init.MODID, resultId));
+			var result = Registries.POTION.getEntry(Identifier.of(Init.MODID, resultId));
 			if (result.isEmpty()) return;
 			mapPotions(in, ingredient, result.get(), builder);
 			variantRecipes(result.get(), builder);
