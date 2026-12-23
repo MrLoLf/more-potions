@@ -1,25 +1,15 @@
 {
 	"schemaVersion": 1,
 	"id": "morepotions",
-	"version": "1.0.2",
+	"version": "${version}",
 	"name": "More Potions",
 	"description": "Makes every potion effect brewable!",
-	"authors": [
-		"MrLoLf"
-	],
-	"contact": {
-		"sources": "https://github.com/MrLoLf/more-potions"
-	},
+	"authors": ["MrLoLf"],
+	"contact": {"sources": "https://github.com/MrLoLf/more-potions"},
 	"license": "MIT",
 	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"net.mrlolf.morepotions.Init"
-		]
-	},
-	"mixins": [
-		"morepotions.mixins.json"
-	],
+	"entrypoints": {"main": ["net.mrlolf.morepotions.Init"]},
+	"mixins": ["morepotions.mixins.json"],
 	"depends": {
 		"fabricloader": ">=0.14.17",
 		"fabric": "*",

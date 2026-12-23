@@ -65,6 +65,20 @@ public final class MorePotions {
 	public static final Potion LONG_HEALTH_BOOST = register("long_health_boost", new Potion(new StatusEffectInstance(StatusEffects.HEALTH_BOOST, 4 * 60 * 20)));
 	public static final Potion STRONG_HEALTH_BOOST = register("strong_health_boost", new Potion(new StatusEffectInstance(StatusEffects.HEALTH_BOOST, 60 * 20, 1)));
 	
+
+	public static final Potion CONDUIT_POWER = register("conduit_power", new Potion(new StatusEffectInstance(StatusEffects.CONDUIT_POWER, 3600)), Items.CONDUIT, Potions.AWKWARD);
+	public static final Potion LONG_CONDUIT_POWER = register("long_conduit_power", new Potion(new StatusEffectInstance(StatusEffects.CONDUIT_POWER, 9600)));
+	public static final Potion STRONG_CONDUIT_POWER = register("strong_conduit_power", new Potion(new StatusEffectInstance(StatusEffects.CONDUIT_POWER, 1800, 1)));
+	public static final Potion DOLPHINS_GRACE = register("dolphins_grace", new Potion(new StatusEffectInstance(StatusEffects.DOLPHINS_GRACE, 3600)), Items.HEART_OF_THE_SEA, Potions.AWKWARD);
+	public static final Potion LONG_DOLPHINS_GRACE = register("long_dolphins_grace", new Potion(new StatusEffectInstance(StatusEffects.DOLPHINS_GRACE, 9600)));
+	public static final Potion STRONG_DOLPHINS_GRACE = register("strong_dolphins_grace", new Potion(new StatusEffectInstance(StatusEffects.DOLPHINS_GRACE, 1800, 1)));
+	public static final Potion GLOWING = register("glowing", new Potion(new StatusEffectInstance(StatusEffects.GLOWING, 3600)), Items.GLOW_INK_SAC, Potions.AWKWARD);
+	public static final Potion LONG_GLOWING = register("long_glowing", new Potion(new StatusEffectInstance(StatusEffects.GLOWING, 9600)));
+	public static final Potion STRONG_GLOWING = register("strong_glowing", new Potion(new StatusEffectInstance(StatusEffects.GLOWING, 1800, 1)));
+	public static final Potion DARKNESS = register("darkness", new Potion(new StatusEffectInstance(StatusEffects.DARKNESS, 3600)), Items.OBSIDIAN, Potions.AWKWARD);
+	public static final Potion LONG_DARKNESS = register("long_darkness", new Potion(new StatusEffectInstance(StatusEffects.DARKNESS, 9600)));
+	public static final Potion STRONG_DARKNESS = register("strong_darkness", new Potion(new StatusEffectInstance(StatusEffects.DARKNESS, 1800, 1)));
+
 	public static void init() {
 		RECIPES.forEach(RecipeToInit::init);
 		mapPotions(ABSORPTION, Items.FERMENTED_SPIDER_EYE, Potions.HARMING);
