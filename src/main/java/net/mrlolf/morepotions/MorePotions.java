@@ -88,6 +88,10 @@ public final class MorePotions {
 	public static final RegistryEntry<Potion> LONG_RAID_OMEN = register("long_raid_omen", new Potion("long_raid_omen", new StatusEffectInstance(StatusEffects.RAID_OMEN, 2400)));
 	public static final RegistryEntry<Potion> STRONG_RAID_OMEN = register("strong_raid_omen", new Potion("strong_raid_omen", new StatusEffectInstance(StatusEffects.RAID_OMEN, 600, 1)));
 
+	public static final RegistryEntry<Potion> BREATH_OF_THE_NAUTILUS = register("breath_of_the_nautilus", new Potion("breath_of_the_nautilus", new StatusEffectInstance(StatusEffects.BREATH_OF_THE_NAUTILUS, 3600)), Items.NAUTILUS_SHELL, Potions.AWKWARD);
+	public static final RegistryEntry<Potion> LONG_BREATH_OF_THE_NAUTILUS = register("long_breath_of_the_nautilus", new Potion("long_breath_of_the_nautilus", new StatusEffectInstance(StatusEffects.BREATH_OF_THE_NAUTILUS, 9600)));
+	public static final RegistryEntry<Potion> STRONG_BREATH_OF_THE_NAUTILUS = register("strong_breath_of_the_nautilus", new Potion("strong_breath_of_the_nautilus", new StatusEffectInstance(StatusEffects.BREATH_OF_THE_NAUTILUS, 1800, 1)));
+
 	// Potion registration happens in the static initializers above; this only
 	// forces class initialization when called from ModInitializer.
 	public static void init() {}

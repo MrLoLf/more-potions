@@ -309,5 +309,17 @@
 	"item.minecraft.lingering_potion.effect.strong_raid_omen": "Raid Omen",
 	"item.minecraft.tipped_arrow.effect.raid_omen": "Raid Omen",
 	"item.minecraft.tipped_arrow.effect.long_raid_omen": "Raid Omen",
-	"item.minecraft.tipped_arrow.effect.strong_raid_omen": "Raid Omen"
+	"item.minecraft.tipped_arrow.effect.strong_raid_omen": "Raid Omen",
+	"item.minecraft.potion.effect.breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.potion.effect.long_breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.potion.effect.strong_breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.splash_potion.effect.breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.splash_potion.effect.long_breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.splash_potion.effect.strong_breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.lingering_potion.effect.breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.lingering_potion.effect.long_breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.lingering_potion.effect.strong_breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.tipped_arrow.effect.breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.tipped_arrow.effect.long_breath_of_the_nautilus": "Breath of the Nautilus",
+	"item.minecraft.tipped_arrow.effect.strong_breath_of_the_nautilus": "Breath of the Nautilus"
 }
